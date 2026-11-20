@@ -1,0 +1,6 @@
+# Version limits for Raspberry Pi OS Bookworm (system numpy 1.24).
+# Stops pip from installing numpy 2.x, which can break picamera2 from apt.
+# Usage:  pip install -r requirements.txt -c constraints-bookworm.txt
+numpy<2
+opencv-contrib-python<4.12
+matplotlib<3.11

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment (rebuild with: pip install -r requirements.txt)
+.venv/
+
+# Runtime output
+logs/
+
+# Google's MediaPipe model: not our code, downloaded automatically on first run
+pidog_gesture/models/
+*.part
+
+# OS clutter
+.DS_Store
+Thumbs.db

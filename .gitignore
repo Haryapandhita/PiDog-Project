@@ -1,0 +1,6 @@
+# Voice demo clips, not part of the project
+voice-samples/
+
+# OS clutter
+.DS_Store
+Thumbs.db

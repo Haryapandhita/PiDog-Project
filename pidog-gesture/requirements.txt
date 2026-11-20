@@ -1,0 +1,4 @@
+# pidog, robot-hat and picamera2 are NOT installed from here:
+# - pidog & robot-hat: follow SunFounder's official install (already there if the robot has run before)
+# - picamera2: from apt (sudo apt install python3-picamera2)
+mediapipe>=1.2
