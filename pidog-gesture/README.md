@@ -114,6 +114,32 @@ Camera -> MediaPipe (21 hand points) -> classify() -> GestureStabilizer -> Gestu
 
 ---
 
+## Quick start from a Mac (one command)
+
+`pidog.sh` does the whole install and run from the laptop over SSH: it copies the code to the robot,
+runs the install steps below on it (`scripts/pi_install.sh`), and starts the program.
+SunFounder's `robot-hat`, `vilib` and `pidog` must already be on the robot (see the note below).
+The Mac and the robot must be on the same WiFi.
+
+```bash
+cd ~/Documents/GitHub/PiDog-Project/pidog-gesture
+./pidog.sh setup <user>@<robot-ip>   # first time only; remembers the address
+./pidog.sh run                       # gesture control; the video opens in the browser
+```
+
+| Command | What it does |
+|---|---|
+| `./pidog.sh setup [user@ip]` | copy + install on the robot (safe to run again) |
+| `./pidog.sh run [options]` | copy the latest code and start gesture control with sudo |
+| `./pidog.sh eval [options]` | copy the latest code and run the accuracy evaluation |
+| `./pidog.sh sync` | only copy the code |
+| `./pidog.sh ssh` | open a terminal on the robot |
+| `./pidog.sh host [user@ip]` | show / change the saved robot address |
+| `./pidog.sh webcam [options]` | test on the Mac's webcam without the robot |
+
+Options after `run` / `eval` / `webcam` go to the program, e.g. `./pidog.sh run --hflip --voice-pitch 1.5`.
+You type the robot's password at most once every 10 minutes. Ctrl+C stops the robot.
+
 ## Installing on the Raspberry Pi 5
 
 > Use **64-bit Raspberry Pi OS**. SunFounder's libraries (`robot-hat` branch 2.5.x, `vilib`, `pidog`)

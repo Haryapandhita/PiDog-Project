@@ -12,6 +12,9 @@ logs/
 pidog_gesture/models/
 *.part
 
+# Saved robot address for ./pidog.sh (personal, per laptop)
+.pidog-host
+
 # OS clutter
 .DS_Store
 Thumbs.db
